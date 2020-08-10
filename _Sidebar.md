@@ -1,1 +1,1 @@
-양학으로는 실력 안늘어~
+[양학으로는 실력 안늘어~](https://github.com/antaehyeon/Hyeon-Schedule/wiki)
